@@ -1,0 +1,6 @@
+.agents/
+perpustakaan/prisma/dev.db
+perpustakaan/prisma/dev.db-journal
+perpustakaan/.env
+node_modules/
+.next/
